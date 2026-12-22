@@ -1,19 +1,17 @@
 
-name: Marsad News Monitor
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '17 * * * *'
-
-jobs:
-  monitor:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Check system
-        run: |
-          echo "Marsad News Automation is running"
-          date -u
+{
+  "sources": [
+    {
+      "name": "وكالة الأنباء العراقية",
+      "url": "https://ina.iq/rss.xml"
+    },
+    {
+      "name": "BBC Arabic",
+      "url": "https://feeds.bbci.co.uk/arabic/rss.xml"
+    },
+    {
+      "name": "الجزيرة",
+      "url": "https://www.aljazeera.net/aljazeerarss/ar.xml"
+    }
+  ]
+}
