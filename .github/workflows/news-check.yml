@@ -1,0 +1,19 @@
+
+name: Marsad News Monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check system
+        run: |
+          echo "Marsad News Automation is running"
+          date -u
