@@ -1,10 +1,12 @@
-
 name: Marsad News Monitor
 
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 * * * *'
+
+permissions:
+  contents: read
 
 jobs:
   monitor:
@@ -13,7 +15,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Check system
-        run: |
-          echo "Marsad News Automation is running"
-          date -u
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch news feeds
+        run: python news_monitor.py
