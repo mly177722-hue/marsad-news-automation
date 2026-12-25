@@ -2,16 +2,24 @@
 {
   "sources": [
     {
-      "name": "وكالة الأنباء العراقية",
-      "url": "https://ina.iq/rss.xml"
-    },
-    {
       "name": "BBC Arabic",
       "url": "https://feeds.bbci.co.uk/arabic/rss.xml"
     },
     {
       "name": "الجزيرة",
       "url": "https://www.aljazeera.net/aljazeerarss/ar.xml"
+    },
+    {
+      "name": "شفق نيوز",
+      "url": "https://www.shafaq.com/ar/rss"
+    },
+    {
+      "name": "السومرية - آخر الأخبار",
+      "url": "https://www.alsumaria.tv/Rss/iraq-latest-news/ar"
+    },
+    {
+      "name": "السومرية - الأخبار العامة",
+      "url": "https://www.alsumaria.tv/Rss/News"
     }
   ]
 }
